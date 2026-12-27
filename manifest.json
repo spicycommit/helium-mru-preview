@@ -1,0 +1,28 @@
+{
+  "manifest_version": 3,
+  "permissions": ["tabs", "activeTab", "scripting"],
+  "host_permissions": ["<all_urls>"],
+  "name": "Helium MRU Preview",
+  "version": "0.1.0",
+  "description": "Hold Ctrl and tap Tab to preview recent tabs in MRU order.",
+  "background": {
+    "service_worker": "src/background.js"
+  },
+  "action": {
+    "default_title": "Helium MRU Preview"
+  },
+  "commands": {
+    "cycle-next": {
+      "suggested_key": {
+        "default": "Ctrl+Q"
+      },
+      "description": "Cycle to next recent tab"
+    },
+    "cycle-prev": {
+      "suggested_key": {
+        "default": "Ctrl+Shift+Q"
+      },
+      "description": "Cycle to previous recent tab"
+    }
+  }
+}
