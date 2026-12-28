@@ -2,6 +2,12 @@
 
 A browser extension for Helium and other Chromium-based browsers that switches between tabs in most recently used (MRU) order, with a visual preview of each tab.
 
+<img width="3840" height="2160" alt="Helium MRU Preview tab switcher"  src="https://github.com/user-attachments/assets/aa27fc8d-fa1f-45e1-90b7-873021f5bc93" />
+
+## Demo
+
+https://github.com/user-attachments/assets/1815e125-68ca-43a2-aa23-1ac91f747671
+
 ## Features
 
 - Tabs in the current window, ordered by most recent use
@@ -20,8 +26,8 @@ A browser extension for Helium and other Chromium-based browsers that switches b
 
 | Action                                     | Keys                            |
 | ------------------------------------------ | ------------------------------- |
-| Open the switcher and move to the next tab | `Ctrl+Q`                        |
-| Move to the previous tab                   | `Ctrl+Shift+Q`                  |
+| Open the switcher and move to the next tab | `Ctrl+Tab`                        |
+| Move to the previous tab                   | `Ctrl+Shift+Tab`                  |
 | Switch to the selected tab                 | Release `Ctrl`, or click a card |
 | Cancel                                     | `Esc`                           |
 
